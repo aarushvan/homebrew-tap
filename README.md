@@ -1,5 +1,5 @@
-# Aorta Homebrew Tap
+# Aorta for Apple silicon
 
-The Homebrew cask for Aorta is not available yet. It will ship after a signed, notarized macOS release.
+On macOS 15 or later, run `brew install --cask aarushvan/tap/aorta`. Update with `brew upgrade --cask aorta`.
 
-Until then, macOS users should [build Aorta from source](https://github.com/aarushvan/Aorta#install).
+This [preview](https://github.com/aarushvan/Aorta/releases/latest) is ad-hoc signed and unnotarized. If you trust the verified download and macOS blocks first launch, use System Settings → Privacy & Security → Open Anyway.
