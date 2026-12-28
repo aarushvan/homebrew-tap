@@ -1,6 +1,6 @@
 cask "aorta" do
-  version "0.1.0"
-  sha256 "04d39e3648fbf567f63ff5fa066dc568092f00bfe2f89185d6388acf3ff31600"
+  version "0.1.1"
+  sha256 "f954969e31599b976576fb45882d459fc060e0b1ea0f156974fd947b03eb68a7"
 
   url "https://github.com/aarushvan/Aorta/releases/download/v#{version}/Aorta-#{version}-macos-arm64-unsigned.dmg"
   name "Aorta"
